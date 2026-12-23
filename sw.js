@@ -1,4 +1,4 @@
-const NAME='bossfight-6a90c6a84c82';
+const NAME='bossfight-ac7cd2c91661';
 const FREMD=["https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.11/katex.min.css", "https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800;900&display=swap", "https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.11/katex.min.js"];
 const EIGEN=['./','index.html','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{
